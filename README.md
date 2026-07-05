@@ -2,7 +2,7 @@
 
 ### Computer Engineer | Full-Stack Developer
 
-Computer Engineering graduate with a strong foundation in full-stack software development. Gained practical experience through academic coursework and personal projects, designing scalable web architectures and robust backend services while focusing on end-to-end, user-centric solutions. Adaptable and eager to learn, with a strong willingness to improve technical and analytical skills.
+Computer Engineer with a strong foundation in full-stack software development. Gained practical experience through academic coursework, personal projects, and internships, designing scalable web architectures and robust backend services while focusing on end-to-end, user-centric solutions. Adaptable and eager to learn, with a strong willingness to improve technical and analytical skills.
 
 ---
 
